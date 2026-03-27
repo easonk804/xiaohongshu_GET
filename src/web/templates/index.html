@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ app_name }}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>🌸 {{ app_name }}</h1>
+            <p class="subtitle">用自然语言浏览小红书内容</p>
+        </header>
+
+        <main class="main">
+            <div class="chat-container">
+                <!-- 消息列表 -->
+                <div id="messages" class="messages">
+                    <div class="message system">
+                        <div class="message-content">
+                            欢迎使用小红书智能浏览 Agent！请输入您的需求，例如：
+                            <ul>
+                                <li>帮我看看这个帖子：https://xhslink.com/xxx</li>
+                                <li>搜索 美妆 教程</li>
+                                <li>看看这个博主：https://www.xiaohongshu.com/user/profile/xxx</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 状态指示器 -->
+                <div id="status-indicator" class="status-indicator hidden">
+                    <span class="spinner"></span>
+                    <span id="status-text">正在处理...</span>
+                </div>
+
+                <!-- 输入区域 -->
+                <div class="input-area">
+                    <textarea 
+                        id="user-input" 
+                        placeholder="输入您的需求..." 
+                        rows="2"
+                    ></textarea>
+                    <button id="send-btn" class="send-btn">
+                        发送
+                    </button>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>MVP 版本 · 仅供测试</p>
+        </footer>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
